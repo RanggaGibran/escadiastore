@@ -1,0 +1,17 @@
+name: EscadiaStoreBridge
+main: com.escadia.storebridge.EscadiaStoreBridge
+version: 1.0.0
+api-version: '1.21'
+author: Escadia
+website: https://escadia.id
+description: Bridges approved purchases from Escadia store into in-game rewards.
+softdepend:
+  - LuckPerms
+commands:
+  escadiastore:
+    description: EscadiaStore admin command
+    usage: /<command> check <username>
+permissions:
+  escadiastore.admin:
+    description: Allows admin operations for EscadiaStoreBridge
+    default: op

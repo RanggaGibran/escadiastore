@@ -1,0 +1,9 @@
+serverKey: "cd85fd07b3c6465ba276c74edbfa4f44c907d127953944cc94e80dc6f0f6f531"
+baseUrl: "https://escadia.id"
+pollIntervalSeconds: 60
+timeoutMillis: 5000
+maxRewardsPerPoll: 100
+logVerbose: false
+useLuckPerms: true
+grantRetrySeconds: 30
+offlineGrantExpireDays: 30
